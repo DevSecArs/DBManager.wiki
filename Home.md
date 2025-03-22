@@ -9,7 +9,7 @@
 
 ## UseCase
 
-![](https://drive.google.com/file/d/1bh_4Z-TyQTCyhOYOB2TzslVuBRdsMWYT/view?usp=drive_link)
+[![](https://drive.google.com/file/d/1bh_4Z-TyQTCyhOYOB2TzslVuBRdsMWYT/view?usp=drive_link)](https://drive.google.com/file/d/1bh_4Z-TyQTCyhOYOB2TzslVuBRdsMWYT/view?usp=drive_link)
 
 ## Регистрация и авторизация
 
