@@ -11,6 +11,10 @@
 
 ![](https://github.com/PyArslan/DBManager/blob/main/UseCase.png)
 
+## Диаграмма классов
+
+![](https://github.com/PyArslan/DBManager/blob/main/Classes.png)
+
 ## Регистрация и авторизация
 
 ### Регистрация
