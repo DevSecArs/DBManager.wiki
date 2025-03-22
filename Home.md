@@ -9,7 +9,7 @@
 
 ## UseCase
 
-![](https://github.com/PyArslan/DBManager/blob/main/UseCase.png)
+
 
 ## Регистрация и авторизация
 
