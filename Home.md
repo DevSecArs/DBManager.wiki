@@ -19,6 +19,18 @@
 
 ![](https://github.com/PyArslan/DBManager/blob/main/git_scheme_backup-inversion.png)
 
+### Основные ветки:
+> main: стабильная версия.
+> develop: интеграция новых функций.
+
+### Функциональные ветки:
+> feature/des: реализация шифрования DES.
+> feature/sha-512: реализация хэширования SHA-512.
+> feature/shortest-path: поиск кратчайшего расстояния между вершинами графа.
+> feature/bisection-method: метод деления пополам.
+> feature/auth-system: авторизация и регистрация.
+> ui: оконный интерфейс на Qt.
+
 ## Регистрация и авторизация
 
 ### Регистрация
