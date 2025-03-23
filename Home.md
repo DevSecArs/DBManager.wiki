@@ -17,7 +17,7 @@
 
 ## Схема веток
 
-![](https://github.com/PyArslan/DBManager/blob/main/git_scheme_backup-Photoroom.png)
+![](https://github.com/PyArslan/DBManager/blob/main/git_scheme_backup-inversion.png)
 
 ## Регистрация и авторизация
 
