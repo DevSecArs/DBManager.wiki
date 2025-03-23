@@ -15,6 +15,10 @@
 
 ![](https://github.com/PyArslan/DBManager/blob/main/Classes.png)
 
+## Схема веток
+
+![](https://github.com/PyArslan/DBManager/blob/main/git_scheme_backup-Photoroom.png)
+
 ## Регистрация и авторизация
 
 ### Регистрация
