@@ -17,7 +17,7 @@
 
 ## Схема веток
 
-![](https://github.com/PyArslan/DBManager/blob/main/git_scheme_backup-inversion.png)
+![](https://github.com/PyArslan/DBManager/blob/main/git_diag.png)
 
 ### Основные ветки:
 * main: стабильная версия.
