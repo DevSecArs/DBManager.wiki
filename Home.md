@@ -16,7 +16,7 @@
 
 ## UseCase
 
-![](https://github.com/PyArslan/DBManager/blob/main/UseCase.png)
+![](https://github.com/PyArslan/DBManager/blob/main/usecaseFinal.jpg)
 
 ## Диаграмма классов
 
