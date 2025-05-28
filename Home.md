@@ -20,7 +20,7 @@
 
 ## Диаграмма классов
 
-![](https://github.com/PyArslan/DBManager/blob/main/Classes.png)
+![](https://github.com/PyArslan/DBManager/blob/main/Диаграмма_классов_сервера.drawio.png)
 
 ## Схема веток
 
